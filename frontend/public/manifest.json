@@ -1,0 +1,40 @@
+{
+  "name": "RideEase - Moving Services",
+  "short_name": "RideEase",
+  "description": "Efficient and reliable vehicle rental service",
+  "start_url": "/",
+  "theme_color": "#fb9b41",
+  "background_color": "#1F1F1F",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "auto",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "icon512_maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon512_rounded.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Book Vehicle",
+      "url": "/vehicles",
+      "description": "Start booking a vehicle"
+    },
+    {
+      "name": "My Bookings",
+      "url": "/bookings",
+      "description": "View your bookings"
+    }
+  ],
+  "categories": ["transport", "business", "utilities"],
+  "prefer_related_applications": false
+}

@@ -1,0 +1,69 @@
+{
+  "howItWorks": [
+    {
+
+      "title": "Select Your Vehicle",
+
+      "description": "Select from our range of vehicles based on your needs",
+      "icon": "Truck"
+    },
+    {
+      "title": "Book Your Date",
+      "description": "Pick your preferred date and duration",
+      "icon": "Clock"
+    },
+    {
+      "title": "Get Moving",
+      "description": "Secure payment and get on the road",
+      "icon": "CheckCircle"
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "title": "Wide Vehicle Selection",
+      "description": "From small vans to large trucks, we have it all"
+    },
+    {
+      "title": "Flexible Rental Periods",
+      "description": "Rent for as short as a day or as long as you need"
+    },
+    {
+      "title": "Transparent Pricing",
+      "description": "No hidden fees, clear pricing structure"
+    },
+    {
+      "title": "Easy Booking Process",
+      "description": "Book your vehicle in minutes, not hours"
+    },
+    {
+      "title": "Secure Payments",
+      "description": "Your transactions are always protected"
+    },
+    {
+      "title": "24/7 Support",
+      "description": "We're here to help whenever you need us"
+    }
+  ],
+  "footer": {
+    "essential": [
+      {
+        "title": "Contact",
+        "href": "/contact"
+      },
+      {
+        "title": "About",
+        "href": "/about"
+      }
+    ],
+    "socials": [
+      {
+        "title": "Twitter",
+        "href": "https://twitter.com"
+      },
+      {
+        "title": "LinkedIn",
+        "href": "https://linkedin.com"
+      }
+    ]
+  }
+}

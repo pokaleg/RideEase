@@ -1,0 +1,11 @@
+{
+
+  "extends": ["next/core-web-vitals", "next/typescript"],
+  "rules": {
+    "no-unused-vars": "off", // Disable warnings for unused variables
+    "@typescript-eslint/no-unused-vars": "off", // Disable TypeScript unused vars
+    "@typescript-eslint/no-explicit-any": "off", // Allow the use of `any` type
+    "react/no-unescaped-entities": "off" // Allow unescaped characters like `'` or `"`
+  }
+
+}

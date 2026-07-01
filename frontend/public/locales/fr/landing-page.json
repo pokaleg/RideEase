@@ -1,0 +1,67 @@
+{
+  "howItWorks": [
+    {
+      "title": "Sélectionnez votre véhicule",
+      "description": "Choisissez parmi notre gamme de véhicules en fonction de vos besoins",
+      "icon": "Truck"
+    },
+    {
+      "title": "Réservez votre date",
+      "description": "Choisissez votre date et durée préférées",
+      "icon": "Clock"
+    },
+    {
+      "title": "Commencez à déménager",
+      "description": "Paiement sécurisé et prenez la route",
+      "icon": "CheckCircle"
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "title": "Large sélection de véhicules",
+      "description": "Des petites camionnettes aux grands camions, nous avons tout"
+    },
+    {
+      "title": "Périodes de location flexibles",
+      "description": "Louez pour une journée ou aussi longtemps que nécessaire"
+    },
+    {
+      "title": "Tarification transparente",
+      "description": "Pas de frais cachés, structure de prix claire"
+    },
+    {
+      "title": "Processus de réservation facile",
+      "description": "Réservez votre véhicule en quelques minutes, pas en heures"
+    },
+    {
+      "title": "Paiements sécurisés",
+      "description": "Vos transactions sont toujours protégées"
+    },
+    {
+      "title": "Assistance 24/7",
+      "description": "Nous sommes là pour vous aider quand vous en avez besoin"
+    }
+  ],
+  "footer": {
+    "essential": [
+      {
+        "title": "Contact",
+        "href": "/contact"
+      },
+      {
+        "title": "À propos",
+        "href": "/about"
+      }
+    ],
+    "socials": [
+      {
+        "title": "Twitter",
+        "href": "https://twitter.com"
+      },
+      {
+        "title": "LinkedIn",
+        "href": "https://linkedin.com"
+      }
+    ]
+  }
+}
